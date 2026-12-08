@@ -1,7 +1,7 @@
 /* Stormlight Creator v3.0.8 PWA. Scope-isolated, versioned app-shell cache. */
 const PREFIX = 'stormlight-creator:' + self.registration.scope + ':';
-const CACHE = PREFIX + '3.0.8-pwa-c1570e0d509a';
-const FILES = ["./index.html", "./manifest.webmanifest", "./pwa.js", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png"];
+const CACHE = PREFIX + '3.0.8-pwa-iconfix-v2';
+const FILES = ["./index.html", "./manifest.webmanifest", "./pwa.js", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png", "./apple-touch-icon.png", "./apple-touch-icon-v2.png", "./apple-touch-icon-167-v2.png", "./apple-touch-icon-152-v2.png"];
 const URLS = FILES.map(path => new URL(path, self.registration.scope).href);
 const INDEX = URLS[0];
 self.addEventListener('install', event => {
