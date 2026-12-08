@@ -1,0 +1,10 @@
+apple-touch-icon.png: 180x180, emblem height 84.4%, opaque RGB
+apple-touch-icon-v3.png: 180x180, emblem height 84.4%, opaque RGB
+apple-touch-icon-152-v3.png: 152x152, emblem height 84.2%, opaque RGB
+apple-touch-icon-167-v3.png: 167x167, emblem height 84.4%, opaque RGB
+icons/apple-touch-icon.png: 180x180, emblem height 84.4%, opaque RGB
+icons/icon-192.png: 192x192, emblem height 83.9%, opaque RGB
+icons/icon-512.png: 512x512, emblem height 84.6%, opaque RGB
+icons/icon-maskable-512.png: 512x512, emblem height 74.6%, opaque RGB
+All service-worker cache paths exist; new cache ID v3.
+All application scripts unchanged.
