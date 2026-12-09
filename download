@@ -1,8 +1,0 @@
-# Keep local backups and characters out of the public repository.
-*.json
-!package.json
-!package-lock.json
-*.zip
-*.pdf
-.DS_Store
-Thumbs.db
